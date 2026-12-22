@@ -1,0 +1,18 @@
+# What she says. One line each, change them as you like, then restart her.
+# Lines starting with # are ignored.
+Drink water!
+Stretch a bit!
+Look out of the window for 20 seconds. Your eyes will thank you!
+Sit up straight! I can see you.
+Did you save your work?
+You are doing great today!
+Double the current and the heat in the wire goes up four times!
+In star, each winding gets only about 58% of the line voltage.
+Star starting cuts the line current to about one third of delta.
+Swap any two phases and a three-phase motor runs backwards!
+A 4-pole motor on 50 Hz has a synchronous speed of 1500 rpm.
+A transformer does not work on steady DC.
+Capacitors can stay charged after the power is off. Careful!
+An RCD watches for leakage. It does not protect against overload!
+Are you even working??
+

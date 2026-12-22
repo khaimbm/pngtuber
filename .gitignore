@@ -1,0 +1,31 @@
+# Private: what she remembers about the user, reminders, place on the screen
+memory.txt
+memory.txt.new
+pet_state.json
+
+# Keys
+.env
+.env.*
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+
+# Voice model and its packages: too big, and not ours. See README.md
+kokoro/model/
+kokoro/lib/
+
+# Notes and picture-making scripts that stay on this PC
+HANDOFF.md
+GITHUB_UPLOAD.md
+tools/
+
+# Shortcuts hold a path of this PC
+*.lnk

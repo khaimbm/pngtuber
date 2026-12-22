@@ -1,0 +1,4 @@
+# numpy and opencv are optional: without them she runs, but stays stiff
+pillow
+numpy
+opencv-python-headless
