@@ -4,7 +4,7 @@
 
 Kurumi is a tiny, sassy vampire princess who lives on your Windows taskbar. She walks around, reacts to your mouse, reminds you of things, and can chat with you through Google Gemini.
 
-Built with [Claude Code](https://claude.com/claude-code). Her pictures were generated with Google Gemini.
+Kurumi is an original character by [khaimbm](https://github.com/khaimbm). Her chibi version and poses were made from that idea with the help of Google Gemini. The app was built with [Claude Code](https://claude.com/claude-code).
 
 ## Features
 
@@ -109,3 +109,8 @@ Restart her after every change.
 ## Code
 
 `pet.pyw` starts her and the `kurumi` folder holds all the code. `kurumi/__init__.py` says what each file does. If she cannot start, the reason is written to `pet_error.log`.
+
+## License
+
+- **Code:** [MIT](LICENSE). Use it, change it and share it, but keep the copyright notice.
+- **Kurumi herself:** her pictures, icon and character design are **not** covered by the MIT license. All rights reserved. See [ART.md](ART.md) for what is okay.
